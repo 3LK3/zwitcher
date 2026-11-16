@@ -47,6 +47,9 @@
                 </DockPanel>
             </Border>
             <DataTemplate.Triggers>
+                <Trigger SourceName="Row" Property="IsMouseOver" Value="True">
+                    <Setter TargetName="Row" Property="Background" Value="#33FFFFFF" />
+                </Trigger>
                 <DataTrigger Binding="{Binding IsSelected}" Value="True">
                     <Setter TargetName="Row" Property="Background" Value="#FF2F6FDE" />
                 </DataTrigger>
@@ -87,6 +90,9 @@
                 </DockPanel>
             </Border>
             <DataTemplate.Triggers>
+                <Trigger SourceName="Tile" Property="IsMouseOver" Value="True">
+                    <Setter TargetName="Tile" Property="Background" Value="#33FFFFFF" />
+                </Trigger>
                 <DataTrigger Binding="{Binding IsSelected}" Value="True">
                     <Setter TargetName="Tile" Property="Background" Value="#FF2F6FDE" />
                 </DataTrigger>
