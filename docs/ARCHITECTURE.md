@@ -212,7 +212,8 @@ only renders what it is told. DWM thumbnails are planned, not built yet (see [Th
 
 - **Mouse:** a click on a row raises `ItemClicked`. Hovering doesn't move the selection:
   the overlay opens under a resting cursor, so that could silently change the selection
-  and a quick Alt+Tab would switch to the wrong window.
+  and a quick Alt+Tab would switch to the wrong window. A hovered row only gets a light
+  highlight.
 
 ### `IWindowActivator` (Core/Switching, implemented by `Win32WindowActivator`)
 Wraps bringing a window to the foreground: restore if minimized

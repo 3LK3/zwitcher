@@ -4,6 +4,13 @@ All notable changes to Zwitcher are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.3] - 2026-12-08
+
+### Changed
+
+- Overlay rows and grid tiles are highlighted when the mouse is over them. Hovering doesn't
+  change the selection.
+
 ## [1.0.2] - 2026-11-09
 
 ### Changed
